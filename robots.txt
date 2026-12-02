@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://suyogfabricators.in
+Sitemap: https://suyogfabricators.in/sitemap.xml
